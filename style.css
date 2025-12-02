@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: rgb(11, 10, 10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+@property --rotate {
+  Syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes borderAnimations {
+  from {
+    --rotate: 0deg;
+  }
+  to {
+    --rotate: 360deg;
+  }
+}
+.box {
+  height: 450px;
+  width: 300px;
+  border-radius: 15px;
+  padding-inline: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0 0px rgb(255, 68, 0);
+  text-shadow: 0 0 5px rgb(255, 0, 0);
+  background: linear-gradient(black) padding-box, conic-gradient(from var(--rotate), black, rgb(255, 68, 0), black) border-box;
+  border: 0px solid rgba(255, 255, 255, 0);
+  margin: 10px;
+  animation: borderAnimations 2.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: paused;
+  transition: all 0.3s linear;
+}
+.box:hover {
+  animation-play-state: running;
+  border: 5px solid rgba(255, 255, 255, 0);
+  box-shadow: 0 0 50px rgb(255, 68, 0);
+  text-shadow: 0 0 12px rgb(255, 0, 0);
+  color: rgb(255, 68, 0);
+}
+.box img {
+  width: 100%;
+  height: 75%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 10px;
+}
+.box h1 {
+  font-size: 28px;
+}
+.box p {
+  font-size: 20px;
+}
+
+.box2 {
+  height: 450px;
+  width: 300px;
+  border-radius: 15px;
+  padding-inline: 10px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0 0px rgb(0, 251, 255);
+  text-shadow: 0 0 5px rgb(0, 251, 255);
+  background: linear-gradient(black) padding-box, conic-gradient(from var(--rotate), black, rgb(0, 251, 255), black) border-box;
+  border: 0px solid rgba(255, 255, 255, 0);
+  margin: 10px;
+  animation: borderAnimations 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: paused;
+  transition: all 0.3s linear;
+}
+.box2:hover {
+  animation-play-state: running;
+  border: 5px solid rgba(255, 255, 255, 0);
+  box-shadow: 0 0 50px rgb(0, 251, 255);
+  text-shadow: 0 0 12px rgb(0, 251, 255);
+  color: rgb(0, 251, 255);
+}
+.box2 img {
+  width: 100%;
+  height: 75%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+.box2 h1 {
+  font-size: 28px;
+}
+.box2 p {
+  font-size: 20px;
+}
+
+.box3 {
+  height: 450px;
+  width: 300px;
+  border-radius: 15px;
+  padding-inline: 10px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0 0px rgb(174, 0, 255);
+  text-shadow: 0 0 5px rgb(174, 0, 255);
+  background: linear-gradient(black) padding-box, conic-gradient(from var(--rotate), black, rgb(174, 0, 255), black) border-box;
+  border: 0px solid rgba(255, 255, 255, 0);
+  margin: 10px;
+  animation: borderAnimations 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: paused;
+  transition: all 0.3s linear;
+}
+.box3:hover {
+  animation-play-state: running;
+  border: 5px solid rgba(255, 255, 255, 0);
+  box-shadow: 0 0 50px rgb(174, 0, 255);
+  text-shadow: 0 0 12px rgb(174, 0, 255);
+  color: rgb(174, 0, 255);
+}
+.box3 img {
+  width: 100%;
+  height: 75%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+.box3 h1 {
+  font-size: 28px;
+}
+.box3 p {
+  font-size: 20px;
+}/*# sourceMappingURL=style.css.map */
